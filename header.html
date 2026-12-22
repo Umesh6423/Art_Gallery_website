@@ -1,0 +1,32 @@
+<header class="site-header">
+    <a class="brand" href="index.html" aria-label="ART GALLERY, home">
+        <img src="css/logo.svg" alt="" width="34" height="34">
+        <span>ART GALLERY<span class="brand-subtitle">Photography &amp; visual stories</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html#work">Photos</a>
+        <a href="about.html">About</a>
+        <details class="theme-control">
+            <summary>Color FX</summary>
+            <div class="theme-panel">
+                <label class="theme-color-label" for="accent-picker">Accent color
+                    <input id="accent-picker" type="color" value="#61f4ff">
+                </label>
+                <div class="theme-swatches" role="group" aria-label="Color presets">
+                    <button type="button" data-accent="#61f4ff" style="--swatch-color:#61f4ff" aria-label="Cyan preset"></button>
+                    <button type="button" data-accent="#bb86fc" style="--swatch-color:#bb86fc" aria-label="Violet preset"></button>
+                    <button type="button" data-accent="#ffb454" style="--swatch-color:#ffb454" aria-label="Amber preset"></button>
+                    <button type="button" data-accent="#7dffb3" style="--swatch-color:#7dffb3" aria-label="Mint preset"></button>
+                </div>
+                <label class="theme-opacity-label" for="accent-opacity">Transparency effects
+                    <input id="accent-opacity" type="range" min="0" max="100" value="100">
+                    <output id="accent-opacity-output" for="accent-opacity">100%</output>
+                </label>
+            </div>
+        </details>
+        <a class="nav-contact" href="mailto:hello@artgallery.photo">Let’s talk <span aria-hidden="true">↗</span></a>
+    </nav>
+</header>

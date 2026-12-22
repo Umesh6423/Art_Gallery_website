@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080d15">
+    <meta name="description" content="ART GALLERY — the photography project behind this visual archive and its field notes from Earth and beyond.">
+    <title>About ART GALLERY — Visual Archive</title>
+    <link rel="icon" type="image/svg+xml" href="css/logo.svg">
+    <link rel="stylesheet" href="css/utilities.css">
+    <link rel="stylesheet" href="style%20.css">
+</head>
+<body class="about-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="ART GALLERY, home">
+            <img src="css/logo.svg" alt="" width="34" height="34">
+            <span>ART GALLERY<span class="brand-subtitle">Photography &amp; visual stories</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+            <span></span><span></span>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+            <a href="index.html#work">Photos</a>
+            <a href="about.html" aria-current="page">About</a>
+            <details class="theme-control">
+                <summary>Color FX</summary>
+                <div class="theme-panel">
+                    <label class="theme-color-label" for="accent-picker">Accent color
+                        <input id="accent-picker" type="color" value="#61f4ff">
+                    </label>
+                    <div class="theme-swatches" role="group" aria-label="Color presets">
+                        <button type="button" data-accent="#61f4ff" style="--swatch-color:#61f4ff" aria-label="Cyan preset"></button>
+                        <button type="button" data-accent="#bb86fc" style="--swatch-color:#bb86fc" aria-label="Violet preset"></button>
+                        <button type="button" data-accent="#ffb454" style="--swatch-color:#ffb454" aria-label="Amber preset"></button>
+                        <button type="button" data-accent="#7dffb3" style="--swatch-color:#7dffb3" aria-label="Mint preset"></button>
+                    </div>
+                    <label class="theme-opacity-label" for="accent-opacity">Transparency effects
+                        <input id="accent-opacity" type="range" min="0" max="100" value="100">
+                        <output id="accent-opacity-output" for="accent-opacity">100%</output>
+                    </label>
+                </div>
+            </details>
+            <a class="nav-contact" href="mailto:hello@artgallery.photo">Let’s talk <span aria-hidden="true">↗</span></a>
+        </nav>
+    </header>
+    <div class="page-scroll-controls" role="group" aria-label="Page scroll controls">
+        <button type="button" data-scroll-step="-1" aria-label="Scroll up">↑</button>
+        <span aria-hidden="true"></span>
+        <button type="button" data-scroll-step="1" aria-label="Scroll down">↓</button>
+    </div>
+
+    <main id="main">
+        <section class="about-page-intro">
+            <p class="eyebrow"><span class="eyebrow-line"></span> Gallery profile · AG-07</p>
+            <h1>Curious by nature.<br><em>Present by choice.</em></h1>
+            <p class="about-page-lede">ART GALLERY is a photography project, observing and collecting signals from the ordinary world.</p>
+        </section>
+        <section class="about-page-story" aria-label="About ART GALLERY">
+            <div class="about-page-image image-loading">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="A sunlit landscape explored through a photographer's lens" loading="eager">
+                <span class="about-image-caption">Out here, paying attention.</span>
+            </div>
+            <div class="about-page-copy">
+                <p>For the past eight years, I’ve been making images for people, places, and brands who believe the best stories don’t need to be rushed. My work is guided by natural light, honest connection, and the small details that make a moment feel like yours.</p>
+                <p>Whether we’re making portraits close to home or documenting a place you can’t stop thinking about, I want the photographs to feel lived-in, warm, and true to you.</p>
+                <p>When I’m not behind the camera, you’ll find me on a trail, looking for the next good cup of coffee, or attempting to keep the houseplants alive.</p>
+                <p class="about-signoff">ART GALLERY <span>—</span></p>
+            </div>
+        </section>
+        <section class="about-page-details">
+            <div>
+                <p class="eyebrow"><span class="eyebrow-line"></span> Mission protocol</p>
+                <h2>Thoughtful from<br><em>the first hello.</em></h2>
+            </div>
+            <p>Every project starts with a conversation. We’ll make a little room for the unexpected, find a pace that feels comfortable, and create photographs that hold onto the feeling — not just the way it looked.</p>
+        </section>
+        <section class="contact-band about-contact">
+            <p class="eyebrow"><span class="eyebrow-line"></span> Have a story to tell?</p>
+            <div class="contact-row">
+                <h2>Let’s make<br><em>something honest.</em></h2>
+                <a class="round-link" href="mailto:hello@artgallery.photo" aria-label="Email ART GALLERY">↗</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="index.html" aria-label="ART GALLERY, home">
+            <img src="css/logo.svg" alt="" width="34" height="34">
+            <span>ART GALLERY<span class="brand-subtitle">Photography &amp; visual stories</span></span>
+        </a>
+        <p class="footer-note">Made slowly, with intention.<br>Portland, Oregon · Available worldwide.</p>
+        <div class="footer-links">
+            <a href="mailto:hello@artgallery.photo">Email <span aria-hidden="true">↗</span></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="copyright">© <span id="year"></span> ART GALLERY</p>
+    </footer>
+    <script src="js/theme.js"></script>
+    <script src="js/visual-effects.js"></script>
+    <script>
+        document.querySelectorAll('.image-loading img').forEach((image) => {
+            const finishLoading = () => image.closest('.image-loading')?.classList.remove('image-loading');
+            if (image.complete && image.naturalWidth > 0) finishLoading();
+            else {
+                image.addEventListener('load', finishLoading, { once: true });
+                image.addEventListener('error', finishLoading, { once: true });
+            }
+        });
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navigation = document.querySelector('.primary-nav');
+        menuToggle.addEventListener('click', () => {
+            const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+            menuToggle.setAttribute('aria-expanded', String(!isOpen));
+            menuToggle.setAttribute('aria-label', isOpen ? 'Open navigation' : 'Close navigation');
+            navigation.classList.toggle('is-open', !isOpen);
+        });
+        navigation.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Open navigation');
+            navigation.classList.remove('is-open');
+        }));
+        const scrollButtons = document.querySelectorAll('[data-scroll-step]');
+        const updateScrollButtons = () => {
+            const atTop = window.scrollY < 8;
+            const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 8;
+            scrollButtons.forEach((button) => {
+                const direction = Number(button.dataset.scrollStep);
+                button.disabled = direction < 0 ? atTop : atBottom;
+            });
+        };
+        scrollButtons.forEach((button) => button.addEventListener('click', () => {
+            window.scrollBy({ top: Number(button.dataset.scrollStep) * window.innerHeight * 0.75, behavior: 'smooth' });
+        }));
+        window.addEventListener('scroll', updateScrollButtons, { passive: true });
+        window.addEventListener('resize', updateScrollButtons);
+        updateScrollButtons();
+        document.querySelector('#year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

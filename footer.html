@@ -1,0 +1,17 @@
+<footer class="site-footer">
+    <a class="brand footer-brand" href="index.html" aria-label="ART GALLERY, back to home">
+        <img src="css/logo.svg" alt="" width="34" height="34">
+        <span>ART GALLERY<span class="brand-subtitle">Photography &amp; visual stories</span></span>
+    </a>
+    <p class="footer-note">Made slowly, with intention.<br>Portland, Oregon · Available worldwide.</p>
+    <div class="footer-links">
+        <a href="mailto:hello@artgallery.photo">Email <span aria-hidden="true">↗</span></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+    </div>
+    <p class="copyright">© <span class="current-year"></span> ART GALLERY</p>
+</footer>
+<script>
+    document.querySelectorAll('.current-year').forEach((year) => {
+        year.textContent = new Date().getFullYear();
+    });
+</script>

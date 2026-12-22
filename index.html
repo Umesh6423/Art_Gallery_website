@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080d15">
+    <meta name="description" content="ART GALLERY — field notes, distant worlds, and human stories captured across the frontier.">
+    <title>ART GALLERY — Visual Archive</title>
+    <link rel="icon" type="image/svg+xml" href="css/logo.svg">
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="css/utilities.css">
+    <link rel="stylesheet" href="style%20.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page-loader" aria-hidden="true">
+        <span class="loader-mark"></span>
+        <span class="loader-label">Calibrating optics</span>
+    </div>
+
+    <header class="site-header">
+        <a class="brand" href="#home" aria-label="ART GALLERY, home">
+            <img src="css/logo.svg" alt="" width="34" height="34">
+            <span>ART GALLERY<span class="brand-subtitle">Photography &amp; visual stories</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+            <span></span><span></span>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+            <a href="#work">Photos</a>
+            <a href="about.html">About</a>
+            <details class="theme-control">
+                <summary>Color FX</summary>
+                <div class="theme-panel">
+                    <label class="theme-color-label" for="accent-picker">Accent color
+                        <input id="accent-picker" type="color" value="#61f4ff">
+                    </label>
+                    <div class="theme-swatches" role="group" aria-label="Color presets">
+                        <button type="button" data-accent="#61f4ff" style="--swatch-color:#61f4ff" aria-label="Cyan preset"></button>
+                        <button type="button" data-accent="#bb86fc" style="--swatch-color:#bb86fc" aria-label="Violet preset"></button>
+                        <button type="button" data-accent="#ffb454" style="--swatch-color:#ffb454" aria-label="Amber preset"></button>
+                        <button type="button" data-accent="#7dffb3" style="--swatch-color:#7dffb3" aria-label="Mint preset"></button>
+                    </div>
+                    <label class="theme-opacity-label" for="accent-opacity">Transparency effects
+                        <input id="accent-opacity" type="range" min="0" max="100" value="100">
+                        <output id="accent-opacity-output" for="accent-opacity">100%</output>
+                    </label>
+                </div>
+            </details>
+            <a class="nav-contact" href="mailto:hello@artgallery.photo">Let’s talk <span aria-hidden="true">↗</span></a>
+        </nav>
+    </header>
+    <div class="page-scroll-controls" role="group" aria-label="Page scroll controls">
+        <button type="button" data-scroll-step="-1" aria-label="Scroll up">↑</button>
+        <span aria-hidden="true"></span>
+        <button type="button" data-scroll-step="1" aria-label="Scroll down">↓</button>
+    </div>
+
+    <main id="main">
+        <section class="hero section-shell" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-line"></span> Field log 07 · Pacific Northwest</p>
+                <h1>Stories in<br><span>the in-between.</span></h1>
+                <p class="hero-intro">A visual archive of human stories and distant horizons. Photographs gathered from the edges of the familiar and beyond.</p>
+                <a class="text-link" href="#work">Open the archive <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-image image-loading">
+                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="A quiet alpine lake reflecting a mountain range at sunrise" fetchpriority="high">
+                <div class="image-note"><span>IMG_0007 // 46.4102° N</span><span>Dolomites · Earth</span></div>
+                <span class="hero-stamp" aria-hidden="true">SIGNAL<br>ACQUIRED</span>
+            </div>
+            <a class="scroll-cue" href="#work" aria-label="Scroll to selected work"><span></span> Scroll to explore</a>
+        </section>
+
+        <section class="work-section section-shell" id="work">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow"><span class="eyebrow-line"></span> Transmission archive · 2023—25</p>
+                        <h2>Selected <em>frames</em></h2>
+                </div>
+                <p class="section-aside">Signals received from near and far.<br>Six moments, preserved in light.</p>
+            </div>
+            <div class="gallery-toolbar">
+                <div class="filter-list" role="group" aria-label="Filter photographs">
+                    <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work <span id="total-photo-count">06</span></button>
+                    <button class="filter-button" type="button" data-filter="people" aria-pressed="false">People</button>
+                    <button class="filter-button" type="button" data-filter="places" aria-pressed="false">Places</button>
+                    <button class="filter-button" type="button" data-filter="details" aria-pressed="false">Details</button>
+                    <button class="filter-button" type="button" data-filter="uploads" aria-pressed="false" hidden>Uploads <span id="upload-photo-count">00</span></button>
+                </div>
+                <div class="gallery-actions">
+                    <div class="upload-tools">
+                        <label class="upload-button" for="photo-upload"><span aria-hidden="true">＋</span> Add photos</label>
+                        <input class="u-visually-hidden" id="photo-upload" type="file" accept="image/*" multiple>
+                    </div>
+                    <p class="gallery-count" aria-live="polite">Showing <span id="visible-count">06</span> of <span id="gallery-total-count">06</span> photos</p>
+                    <p class="upload-status" id="upload-status" aria-live="polite">Photo previews stay in this browser; nothing is sent to a server.</p>
+                </div>
+            </div>
+            <div class="gallery-grid">
+                <button class="photo-card photo-card--large image-loading" type="button" data-category="places" data-title="The long way home" data-location="Dolomites, Italy · 2024" aria-label="View The long way home">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Sunlit mountain peaks rising above a valley" loading="lazy">
+                    <span class="photo-overlay"><span><span class="photo-category">Places · 2024</span><span class="photo-title">The long way home</span></span><span class="photo-open" aria-hidden="true">↗</span></span>
+                </button>
+                <button class="photo-card photo-card--portrait image-loading" type="button" data-category="people" data-title="Sunday, slowly" data-location="Portland, Oregon · 2025" aria-label="View Sunday, slowly">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="A woman in warm afternoon light, looking toward the camera" loading="lazy">
+                    <span class="photo-overlay"><span><span class="photo-category">People · 2025</span><span class="photo-title">Sunday, slowly</span></span><span class="photo-open" aria-hidden="true">↗</span></span>
+                </button>
+                <button class="photo-card photo-card--wide image-loading" type="button" data-category="details" data-title="A softer kind of morning" data-location="Big Sur, California · 2024" aria-label="View A softer kind of morning">
+                    <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Golden morning light falling across a misty meadow" loading="lazy">
+                    <span class="photo-overlay"><span><span class="photo-category">Details · 2024</span><span class="photo-title">A softer kind of morning</span></span><span class="photo-open" aria-hidden="true">↗</span></span>
+                </button>
+                <button class="photo-card photo-card--portrait image-loading" type="button" data-category="people" data-title="Between chapters" data-location="Brooklyn, New York · 2025" aria-label="View Between chapters">
+                    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="A relaxed portrait in soft window light" loading="lazy">
+                    <span class="photo-overlay"><span><span class="photo-category">People · 2025</span><span class="photo-title">Between chapters</span></span><span class="photo-open" aria-hidden="true">↗</span></span>
+                </button>
+                <button class="photo-card photo-card--large image-loading" type="button" data-category="places" data-title="Where the road goes quiet" data-location="Iceland · 2023" aria-label="View Where the road goes quiet">
+                    <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A winding road crossing a wide, green Icelandic landscape" loading="lazy">
+                    <span class="photo-overlay"><span><span class="photo-category">Places · 2023</span><span class="photo-title">Where the road goes quiet</span></span><span class="photo-open" aria-hidden="true">↗</span></span>
+                </button>
+                <button class="photo-card photo-card--wide image-loading" type="button" data-category="details" data-title="Notes from the coast" data-location="Oregon Coast · 2024" aria-label="View Notes from the coast">
+                    <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Soft waves rolling onto a quiet coastline" loading="lazy">
+                    <span class="photo-overlay"><span><span class="photo-category">Details · 2024</span><span class="photo-title">Notes from the coast</span></span><span class="photo-open" aria-hidden="true">↗</span></span>
+                </button>
+            </div>
+            <p class="gallery-endnote"><span>✳</span> More stories are always in the making.</p>
+        </section>
+
+        <section class="about-section" id="about">
+            <div class="about-image image-loading">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="A photographer's view across a sunlit landscape" loading="lazy">
+                <span class="about-image-caption">Out here, paying attention.</span>
+            </div>
+            <div class="about-copy">
+                <p class="eyebrow"><span class="eyebrow-line"></span> A little about me</p>
+                <h2>Curious by nature.<br><em>Present by choice.</em></h2>
+                <p>ART GALLERY is a photography project drawn to real connection and the beauty hiding in plain sight. For the past eight years, we’ve made images for people, places, and brands who believe the best stories don’t need to be rushed.</p>
+                <p>When I’m not behind the camera, you’ll find me on a trail, looking for the next good cup of coffee, or attempting to keep the houseplants alive.</p>
+                <a class="text-link" href="mailto:hello@artgallery.photo">A project in mind? Say hello <span aria-hidden="true">↗</span></a>
+                <div class="about-signoff">ART GALLERY <span>—</span></div>
+            </div>
+        </section>
+
+        <section class="contact-band">
+            <p class="eyebrow"><span class="eyebrow-line"></span> Have a story to tell?</p>
+            <div class="contact-row">
+                <h2>Let’s make<br><em>something honest.</em></h2>
+                <a class="round-link" href="mailto:hello@artgallery.photo" aria-label="Email ART GALLERY">↗</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="#home" aria-label="ART GALLERY, back to top">
+            <img src="css/logo.svg" alt="" width="34" height="34">
+            <span>ART GALLERY<span class="brand-subtitle">Photography &amp; visual stories</span></span>
+        </a>
+        <p class="footer-note">Made slowly, with intention.<br>Portland, Oregon · Available worldwide.</p>
+        <div class="footer-links">
+            <a href="mailto:hello@artgallery.photo">Email <span aria-hidden="true">↗</span></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="copyright">© <span id="year"></span> ART GALLERY</p>
+    </footer>
+
+    <dialog class="lightbox" aria-label="Photograph preview">
+        <button class="lightbox-close" type="button" aria-label="Close photograph">×</button>
+        <img class="lightbox-image" src="" alt="">
+        <div class="lightbox-caption"><span class="lightbox-title"></span><span class="lightbox-location"></span></div>
+    </dialog>
+
+    <script src="js/theme.js"></script>
+    <script src="js/visual-effects.js"></script>
+    <script>
+        const loader = document.querySelector('.page-loader');
+        const hideLoader = () => {
+            loader.classList.add('is-hidden');
+            document.body.classList.add('is-ready');
+        };
+        window.addEventListener('load', hideLoader, { once: true });
+        window.setTimeout(hideLoader, 1800);
+
+        document.querySelectorAll('.image-loading img').forEach((image) => {
+            const finishLoading = () => image.closest('.image-loading')?.classList.remove('image-loading');
+            if (image.complete && image.naturalWidth > 0) finishLoading();
+            else {
+                image.addEventListener('load', finishLoading, { once: true });
+                image.addEventListener('error', finishLoading, { once: true });
+            }
+        });
+
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navigation = document.querySelector('.primary-nav');
+        menuToggle.addEventListener('click', () => {
+            const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+            menuToggle.setAttribute('aria-expanded', String(!isOpen));
+            menuToggle.setAttribute('aria-label', isOpen ? 'Open navigation' : 'Close navigation');
+            navigation.classList.toggle('is-open', !isOpen);
+        });
+        navigation.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Open navigation');
+            navigation.classList.remove('is-open');
+        }));
+        const scrollButtons = document.querySelectorAll('[data-scroll-step]');
+        const updateScrollButtons = () => {
+            const atTop = window.scrollY < 8;
+            const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 8;
+            scrollButtons.forEach((button) => {
+                const direction = Number(button.dataset.scrollStep);
+                button.disabled = direction < 0 ? atTop : atBottom;
+            });
+        };
+        scrollButtons.forEach((button) => button.addEventListener('click', () => {
+            window.scrollBy({ top: Number(button.dataset.scrollStep) * window.innerHeight * 0.75, behavior: 'smooth' });
+        }));
+        window.addEventListener('scroll', updateScrollButtons, { passive: true });
+        window.addEventListener('resize', updateScrollButtons);
+        updateScrollButtons();
+
+        const filterButtons = document.querySelectorAll('.filter-button');
+        const visibleCount = document.querySelector('#visible-count');
+        const totalPhotoCount = document.querySelector('#total-photo-count');
+        const galleryTotalCount = document.querySelector('#gallery-total-count');
+        const uploadCount = document.querySelector('#upload-photo-count');
+        const uploadFilter = document.querySelector('[data-filter="uploads"]');
+        const uploadInput = document.querySelector('#photo-upload');
+        const uploadStatus = document.querySelector('#upload-status');
+        const galleryGrid = document.querySelector('.gallery-grid');
+        const uploadedPhotoUrls = [];
+        let activeFilter = 'all';
+
+        const updateGallery = () => {
+            const photoCards = document.querySelectorAll('.photo-card');
+            let count = 0;
+            let uploadedCount = 0;
+            photoCards.forEach((card) => {
+                const visible = activeFilter === 'all' || card.dataset.category === activeFilter;
+                card.hidden = !visible;
+                if (visible) count += 1;
+                if (card.dataset.category === 'uploads') uploadedCount += 1;
+            });
+            visibleCount.textContent = String(count).padStart(2, '0');
+            totalPhotoCount.textContent = String(photoCards.length).padStart(2, '0');
+            galleryTotalCount.textContent = String(photoCards.length).padStart(2, '0');
+            uploadCount.textContent = String(uploadedCount).padStart(2, '0');
+            uploadFilter.hidden = uploadedCount === 0;
+        };
+
+        filterButtons.forEach((button) => button.addEventListener('click', () => {
+            activeFilter = button.dataset.filter;
+            filterButtons.forEach((item) => {
+                const active = item === button;
+                item.classList.toggle('is-active', active);
+                item.setAttribute('aria-pressed', String(active));
+            });
+            updateGallery();
+        }));
+
+        const lightbox = document.querySelector('.lightbox');
+        const lightboxImage = document.querySelector('.lightbox-image');
+        const bindPhotoCard = (card) => card.addEventListener('click', () => {
+            const image = card.querySelector('img');
+            lightboxImage.src = image.currentSrc || image.src;
+            lightboxImage.alt = image.alt;
+            document.querySelector('.lightbox-title').textContent = card.dataset.title;
+            document.querySelector('.lightbox-location').textContent = card.dataset.location;
+            lightbox.showModal();
+        });
+        document.querySelectorAll('.photo-card').forEach(bindPhotoCard);
+
+        uploadInput.addEventListener('change', () => {
+            const selectedFiles = Array.from(uploadInput.files || []);
+            if (selectedFiles.length === 0) return;
+
+            const imageFiles = selectedFiles.filter((file) => file.type.startsWith('image/'));
+            const rejectedCount = selectedFiles.length - imageFiles.length;
+            if (imageFiles.length === 0) {
+                uploadStatus.textContent = 'No photos were added. Choose image files only.';
+                uploadInput.value = '';
+                return;
+            }
+
+            imageFiles.forEach((file) => {
+                const title = file.name.replace(/\.[^.]+$/, '') || 'Untitled photo';
+                const imageUrl = URL.createObjectURL(file);
+                uploadedPhotoUrls.push(imageUrl);
+
+                const card = document.createElement('button');
+                card.type = 'button';
+                card.className = 'photo-card image-loading';
+                card.dataset.category = 'uploads';
+                card.dataset.title = title;
+                card.dataset.location = 'Local upload';
+                card.setAttribute('aria-label', `View uploaded photo: ${title}`);
+
+                const image = document.createElement('img');
+                image.src = imageUrl;
+                image.alt = `Uploaded photo: ${title}`;
+                image.loading = 'lazy';
+                const finishLoading = () => card.classList.remove('image-loading');
+                image.addEventListener('load', finishLoading, { once: true });
+                image.addEventListener('error', finishLoading, { once: true });
+                if (image.complete) finishLoading();
+
+                const overlay = document.createElement('span');
+                overlay.className = 'photo-overlay';
+                const caption = document.createElement('span');
+                const category = document.createElement('span');
+                category.className = 'photo-category';
+                category.textContent = 'Uploaded · local';
+                const photoTitle = document.createElement('span');
+                photoTitle.className = 'photo-title';
+                photoTitle.textContent = title;
+                caption.append(category, photoTitle);
+                const openIcon = document.createElement('span');
+                openIcon.className = 'photo-open';
+                openIcon.setAttribute('aria-hidden', 'true');
+                openIcon.textContent = '↗';
+                overlay.append(caption, openIcon);
+                card.append(image, overlay);
+                galleryGrid.append(card);
+                bindPhotoCard(card);
+                if (window.bindPhotoHoverEffects) window.bindPhotoHoverEffects(card);
+                if (window.observeNewGalleryCard) window.observeNewGalleryCard(card);
+            });
+
+            activeFilter = 'all';
+            filterButtons.forEach((button) => {
+                const active = button.dataset.filter === 'all';
+                button.classList.toggle('is-active', active);
+                button.setAttribute('aria-pressed', String(active));
+            });
+            updateGallery();
+            uploadStatus.textContent = `${imageFiles.length} photo${imageFiles.length === 1 ? '' : 's'} added to the local preview.${rejectedCount ? ` Skipped ${rejectedCount} non-image file${rejectedCount === 1 ? '' : 's'}.` : ' Nothing was sent to a server.'}`;
+            uploadInput.value = '';
+        });
+
+        window.addEventListener('beforeunload', () => {
+            uploadedPhotoUrls.forEach((url) => URL.revokeObjectURL(url));
+        });
+        document.querySelector('.lightbox-close').addEventListener('click', () => lightbox.close());
+        lightbox.addEventListener('click', (event) => {
+            if (event.target === lightbox) lightbox.close();
+        });
+        document.querySelector('#year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
